@@ -1,23 +1,21 @@
-# Refrigerator Price & Feature Analysis – Data Analytics Project
+# Employee Management System – SQL Project
 
-This project focuses on analyzing 984 refrigerator models scraped from Flipkart.
-It includes Cleaning, EDA, Visualization, and Machine Learning predictions.
+A complete database system created using MySQL to manage employee records,
+departments, leaves, payroll, qualifications, and salary bonuses.
 
-## 🔹 Key Features
-- Data Cleaning & Preprocessing
-- Univariate, Bivariate & Multivariate Analysis
-- Brand-wise Insights
-- Discount & Rating Analysis
-- Linear Regression Model for Price Prediction
+## 🔹 Modules
+- Employee Details
+- Job Department
+- Payroll Processing
+- Leave Management
+- Qualification Records
+- Salary Bonus System
 
-## 🔹 Tools Used
-Python, Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn
-
-## 🔹 Files Included
-- Analysis Notebook (.ipynb)
-- Visualizations
-- Project Report (PDF)
-- Dataset (CSV)
+## 🔹 Database Deliverables
+- ER Diagram
+- SQL Schema
+- Table Creation Scripts
+- Full Project Documentation (PDF)
 
 ## 🔹 Author
 Jeswanth Jogi
