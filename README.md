@@ -1,2 +1,23 @@
-# Employee-Management-System-
-Employee Management System built using MySQL. Includes employee details, job departments, leave tracking, payroll, qualifications, and salary bonus modules. Features a fully normalized relational database with ER diagram and SQL scripts for complete management.
+# Refrigerator Price & Feature Analysis – Data Analytics Project
+
+This project focuses on analyzing 984 refrigerator models scraped from Flipkart.
+It includes Cleaning, EDA, Visualization, and Machine Learning predictions.
+
+## 🔹 Key Features
+- Data Cleaning & Preprocessing
+- Univariate, Bivariate & Multivariate Analysis
+- Brand-wise Insights
+- Discount & Rating Analysis
+- Linear Regression Model for Price Prediction
+
+## 🔹 Tools Used
+Python, Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn
+
+## 🔹 Files Included
+- Analysis Notebook (.ipynb)
+- Visualizations
+- Project Report (PDF)
+- Dataset (CSV)
+
+## 🔹 Author
+Jeswanth Jogi
